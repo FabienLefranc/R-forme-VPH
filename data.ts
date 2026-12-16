@@ -24961,6 +24961,46 @@ export const CATEGORIES: Category[] = [
               }
             ],
           },
+          {
+            id: "decon",
+            name: "Decon (distribué par Acekare)",
+            models: [
+              {
+                id: "decon-e-drive-nxt",
+                name: "Decon E-Drive NXT",
+                description: "Kit de motorisation à deux moteurs-roues qui transforme un fauteuil roulant manuel en fauteuil électrique piloté au joystick. Il s'adresse aux personnes qui gardent leur fauteuil manuel mais ont besoin d'une propulsion électrique complète au quotidien. Le joystick pivotant intègre un écran LCD (vitesse, batterie, messages). Le système se monte sur la plupart des fauteuils manuels et se retire si besoin ; une commande accompagnateur est proposée en option.",
+                imageUrl: "https://www.deconmobility.com/media/4epnoxmr/e-drive-nxt-thumb.png?upscale=false&width=1200",
+                manufacturerUrl: "https://www.deconmobility.com/en/products/electrical-aids/joystick-controlled/e-drive-nxt/",
+                isPediatric: false,
+                isBariatric: true,
+                details: {
+                  presentation: [
+                    "Deux moteurs dans le moyeu des roues arrière, pilotés par un joystick avec écran intégré.",
+                    "Joystick pivotant pour faciliter les transferts ; plusieurs pommeaux selon la fonction de la main.",
+                    "Paramétrage par le joystick ou par ordinateur (logiciel Smart Tune) ; module Bluetooth intégré.",
+                    "Batterie lithium autorisée en avion (document de vol fourni par le fabricant)."
+                  ],
+                  specs: [
+                    { label: "Poids maximal utilisateur", value: "160 kg (selon configuration et fauteuil)" },
+                    { label: "Poids total maximal", value: "jusqu'à 212 kg (version Heavy Duty)" },
+                    { label: "Moteurs", value: "2 × 150 W, 36 V" },
+                    { label: "Batterie", value: "Lithium-ion 36 V 6,45 Ah (2,4 kg)" },
+                    { label: "Poids du système", value: "environ 16,1 kg (roues 16\") à 16,9 kg (roues 24\")" },
+                    { label: "Tailles de roues", value: "16\", 20\", 22\", 24\", 25\", 26\"" },
+                    { label: "Vitesse maximale", value: "8,5 km/h au joystick, 6 km/h en commande accompagnateur" },
+                    { label: "Autonomie", value: "environ 20 km (roues 16\") à 25 km (roues 20\" à 24\")" },
+                    { label: "Pente maximale", value: "6°" },
+                    { label: "Temps de charge", value: "environ 5 heures" },
+                    { label: "Marquage CE", value: "MDR 2017/745, classe I" }
+                  ],
+                  options: ["Commande accompagnateur", "Pommeaux de joystick alternatifs", "Adaptateurs de fixation selon le modèle de fauteuil"],
+                  pros: ["Garde le fauteuil manuel habituel", "Joystick pivotant avec écran clair", "Démontable, batterie acceptée en avion"],
+                  cons: ["Système lourd (environ 16 à 17 kg)", "Pente maximale limitée à 6°", "CERAHTEC le classe en KIT (commande par l'utilisateur) alors que le fabricant propose aussi une commande accompagnateur", "Coloris non indiqués ; documentation fabricant en anglais"],
+                  colors: []
+                }
+              }
+            ]
+          },
            {
             id: "euromove",
             name: "Euromove",

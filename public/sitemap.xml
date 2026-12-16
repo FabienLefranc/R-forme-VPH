@@ -3367,6 +3367,18 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://assistant-ergo.fr/?cat=aap&amp;sous=KIT&amp;marque=decon</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://assistant-ergo.fr/?cat=aap&amp;sous=KIT&amp;marque=decon&amp;modele=decon-e-drive-nxt</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://assistant-ergo.fr/?cat=aap&amp;sous=KIT&amp;marque=euromove</loc>
     <lastmod>2026-11-02</lastmod>
     <changefreq>weekly</changefreq>
