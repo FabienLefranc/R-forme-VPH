@@ -8490,6 +8490,98 @@ export const CATEGORIES: Category[] = [
             ],
           },
           {
+            id: "loothier",
+            name: "Loothier (distribué par Motion Composites)",
+            models: [
+              {
+                id: "loothier-nord",
+                name: "Loothier Nord",
+                description: "Fauteuil roulant manuel actif à cadre rigide, fabriqué sur mesure en Espagne à partir des mesures de l'utilisateur. Cadre monotube en aluminium 7020 soudé d'une seule pièce, compact pour les transferts et le chargement en voiture. Il vise les utilisateurs autonomes et expérimentés en propulsion.",
+                imageUrl: "https://loothier.com/wp-content/uploads/2023/03/NORD-original-def-base.png",
+                manufacturerUrl: "https://loothier.com/nord/",
+                isPediatric: true,
+                isBariatric: false,
+                details: {
+                  presentation: [
+                    "Cadre rigide monotube (tube de 32 mm) en aluminium 7020, soudé d'une seule pièce et construit sur mesure.",
+                    "Très large plage de dimensions : largeur d'assise de 200 à 500 mm, du petit gabarit à l'adulte.",
+                    "Assise ergonomique ou conique au choix, adaptée au bassin de l'utilisateur.",
+                    "Centre de gravité fixe en standard, réglable en option.",
+                    "Compatible avec le système d'attache Batec pour une motorisation ou une handbike."
+                  ],
+                  specs: [
+                    { label: "Type de cadre", value: "rigide, monotube soudé, sur mesure" },
+                    { label: "Matériau du cadre", value: "aluminium 7020" },
+                    { label: "Largeur d'assise", value: "200 à 500 mm" },
+                    { label: "Profondeur d'assise", value: "200 à 525 mm" },
+                    { label: "Hauteur sol-assise avant", value: "360 à 560 mm" },
+                    { label: "Hauteur sol-assise arrière", value: "340 à 560 mm" },
+                    { label: "Hauteur de dossier", value: "150 à 600 mm" },
+                    { label: "Angle de dossier", value: "-20° à +20°" },
+                    { label: "Carrossage", value: "0°, 1°, 2°, 4° ou 6°" },
+                    { label: "Roues arrière", value: "24\", 25\" ou 26\"" },
+                    { label: "Roulettes avant", value: "3\", 4\" ou 5\"" },
+                    { label: "Poids du fauteuil", value: "à partir de 7 kg (sans accessoires)" },
+                    { label: "Pièce la plus lourde au transfert", value: "à partir de 4 kg" },
+                    { label: "Poids maximal utilisateur", value: "125 kg" },
+                    { label: "Durée de vie prévue", value: "5 ans" }
+                  ],
+                  options: [
+                    "Châssis : centre de gravité réglable, suspension arrière, protections avant de cadre",
+                    "Assise : toile à tension réglable ou à sangles, plaque rigide en carbone, stabilisateur pelvien",
+                    "Dossier : fixe ou rabattable, poignées de poussée rabattables, toile 3D respirante, poches",
+                    "Repose-pieds : tubulaire, palette aluminium ou carbone, palette articulée réglable en angle, palettes relevables, revêtement antidérapant",
+                    "Roues et roulettes : roues Spinergy, pneus increvables, roulettes Frog Legs, fourches à suspension",
+                    "Mains courantes : aluminium, titane, ergonomiques antidérapantes (Carbolife, Siouxx)",
+                    "Freins et protections : freins à pousser ou freins ciseaux, garde-robes fixes, amovibles ou rabattables, avec ou sans garde-boue",
+                    "Accessoires : sacoche avant, système d'attache Batec Bloc"
+                  ],
+                  pros: [
+                    "Cadre sur mesure, compact et rigide pour une propulsion efficace",
+                    "Très léger (à partir de 7 kg)",
+                    "Plage de tailles très étendue, de l'enfant à l'adulte",
+                    "Nombreuses options de réglage et large choix de coloris"
+                  ],
+                  cons: [
+                    "Poids maximal utilisateur limité à 125 kg",
+                    "Centre de gravité fixe en standard : réglage réservé à l'option",
+                    "Cadre soudé sur mesure : prise de mesures précise indispensable, peu de marge si la morphologie évolue",
+                    "Non prévu pour servir de siège dans un véhicule à moteur",
+                    "Fauteuil exigeant, destiné à des utilisateurs expérimentés"
+                  ],
+                  colors: [
+                    { name: "Aluminium naturel satiné", hex: "#C4C7C9" },
+                    { name: "Noir foncé (RAL 9005)", hex: "#0A0A0A" },
+                    { name: "Gris noir (RAL 7021)", hex: "#2F3234" },
+                    { name: "Gris kaki (RAL 7008)", hex: "#6A5F31" },
+                    { name: "Gris jaune (RAL 7034)", hex: "#8F8B66" },
+                    { name: "Gris clair (RAL 7035)", hex: "#CBD0CC" },
+                    { name: "Blanc de sécurité (RAL 9003)", hex: "#F4F4F4" },
+                    { name: "Ivoire clair (RAL 1015)", hex: "#E6D690" },
+                    { name: "Beige vert (RAL 1000)", hex: "#BEBD7F" },
+                    { name: "Jaune olive (RAL 1020)", hex: "#999950" },
+                    { name: "Jaune colza (RAL 1021)", hex: "#F3DA0B" },
+                    { name: "Jaune genêt (RAL 1032)", hex: "#D6AE01" },
+                    { name: "Orange (RAL 2017)", hex: "#F44611" },
+                    { name: "Rouge signalisation (RAL 3020)", hex: "#CC0605" },
+                    { name: "Rouge pourpre (RAL 3004)", hex: "#75151E" },
+                    { name: "Violet bruyère (RAL 4003)", hex: "#DE4C8A" },
+                    { name: "Lilas bleu (RAL 4004)", hex: "#6C4675" },
+                    { name: "Violet de sécurité (RAL 4008)", hex: "#924E7D" },
+                    { name: "Bleu clair (RAL 5012)", hex: "#3B83BD" },
+                    { name: "Bleu cobalt (RAL 5013)", hex: "#1E213D" },
+                    { name: "Bleu turquoise (RAL 5018)", hex: "#3F888F" },
+                    { name: "Bleu océan (RAL 5020)", hex: "#1D334A" },
+                    { name: "Vert jaune (RAL 6018)", hex: "#57A639" },
+                    { name: "Vert pâle (RAL 6021)", hex: "#89AC76" },
+                    { name: "Vert clair (RAL 6027)", hex: "#84C3BE" },
+                    { name: "Vert fibre (RAL 6039)", hex: "#A3B33A" }
+                  ]
+                }
+              }
+            ],
+          },
+          {
             id: "meyra",
             name: "Meyra",
             models: [
@@ -25153,7 +25245,7 @@ export const CATEGORIES: Category[] = [
                   ],
                   options: ["Commande accompagnateur", "Pommeaux de joystick alternatifs", "Adaptateurs de fixation selon le modèle de fauteuil"],
                   pros: ["Garde le fauteuil manuel habituel", "Joystick pivotant avec écran clair", "Démontable, batterie acceptée en avion"],
-                  cons: ["Système lourd (environ 16 à 17 kg)", "Pente maximale limitée à 6°", "CERAHTEC le classe en KIT (commande par l'utilisateur) alors que le fabricant propose aussi une commande accompagnateur", "Coloris non indiqués ; documentation fabricant en anglais"],
+                  cons: ["Système lourd (environ 16 à 17 kg)", "Pente maximale limitée à 6°", "Vitesse limitée à 6 km/h en commande accompagnateur", "Compatibilité et adaptateurs à vérifier selon le fauteuil manuel de la personne"],
                   colors: []
                 }
               }

@@ -931,6 +931,18 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://assistant-ergo.fr/?cat=manuel&amp;sous=FRMA&amp;marque=loothier</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://assistant-ergo.fr/?cat=manuel&amp;sous=FRMA&amp;marque=loothier&amp;modele=loothier-nord</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://assistant-ergo.fr/?cat=manuel&amp;sous=FRMA&amp;marque=meyra</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
