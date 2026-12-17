@@ -7,10 +7,10 @@
 # Codes à enregistrer une seule fois dans GitHub :
 #   Settings > Secrets and variables > Actions > New repository secret
 #     (adresse du serveur : 72.60.93.50, le serveur où pointe assistant-ergo.fr, écrite plus bas)
-#     (identifiant FTP : u637903544, écrit plus bas)
-#     LEFRANC3        mot de passe FTP du compte u637903544
-#     FTP_SERVER_DIR  (facultatif) dossier du site sur le serveur,
-#                     par défaut ./public_html/
+#     (identifiant FTP : u637903544.github, écrit plus bas ; ce compte FTP
+#      arrive directement dans domains/assistant-ergo.fr/public_html)
+#     FTP_SITE_PASSWORD  mot de passe du compte FTP u637903544.github
+#     FTP_SERVER_DIR     (facultatif) dossier d'envoi, par défaut ./
 #
 # Pour relancer une mise en ligne à la main : onglet Actions >
 # « Mise en ligne sur Hostinger » > Run workflow.
@@ -48,11 +48,11 @@ jobs:
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
           server: 72.60.93.50
-          username: u637903544
-          password: ${{ secrets.LEFRANC3 }}
+          username: u637903544.github
+          password: ${{ secrets.FTP_SITE_PASSWORD }}
           protocol: ftps
           local-dir: ./dist/
-          server-dir: ${{ secrets.FTP_SERVER_DIR || './public_html/' }}
+          server-dir: ${{ secrets.FTP_SERVER_DIR || './' }}
           # Ne remplace que les fichiers du site : .htaccess et les autres
           # fichiers ajoutés par Hostinger ne sont jamais supprimés.
           exclude: |
