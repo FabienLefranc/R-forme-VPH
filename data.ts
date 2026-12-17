@@ -3263,6 +3263,61 @@ export const CATEGORIES: Category[] = [
                 }
               },
               {
+                id: 'vermeiren-v500',
+                name: 'Vermeiren V500',
+                description: "Fauteuil roulant manuel léger et pliant, version de base de la gamme V500 (sans dossier inclinable). Pour un usage temporaire ou permanent, en intérieur comme en extérieur. Multi-réglable : profondeur et hauteur d'assise, tension de l'assise et du dossier, accoudoirs et repose-pieds amovibles. Six largeurs d'assise de 39 à 50 cm.",
+                imageUrl: 'https://www.handicap.fr/static/produits/img4/fauteuil-roulant-standard-leger-7927.jpg',
+                manufacturerUrl: 'https://www.vermeiren.fr/web/web.nsf/detailproduct.xsp?CountryVFFRProductGroupFauteuils%20ManuelsSubGroupFauteuils%20l%C3%A9gersSelectedV500',
+                isPediatric: false,
+                isBariatric: false,
+                details: {
+                  presentation: [
+                    "Fauteuil roulant manuel léger, pliant par croisillon, pour un usage temporaire ou permanent.",
+                    "Profondeur d'assise réglable de 44 à 50 cm (par pas de 2 cm) et hauteur d'assise de 45 à 50 cm (kit surbaissé à 42 cm en option).",
+                    "Tension de l'assise et du dossier réglable par sangles.",
+                    "Accoudoirs amovibles, rabattables et réglables en hauteur.",
+                    "Repose-pieds amovibles et escamotables, palettes réglables en inclinaison.",
+                    "Leviers de frein rabattables pour faciliter les transferts ; roues arrière à démontage rapide.",
+                    "Fait partie de la série V : nombreux accessoires et options (V-Drive, double main courante, appui-tête…)."
+                  ],
+                  specs: [
+                    { label: "Catégorie LPPR", value: "FRM (fiche CERAHTEC 25-217)" },
+                    { label: "Largeur d'assise", value: "390, 420, 440, 460, 480 ou 500 mm" },
+                    { label: "Profondeur d'assise", value: "440 à 500 mm" },
+                    { label: "Hauteur d'assise", value: "450 à 500 mm (420 mm avec kit surbaissé)" },
+                    { label: "Hauteur du dossier", value: "400 mm" },
+                    { label: "Largeur totale", value: "570 à 680 mm" },
+                    { label: "Longueur totale", value: "975 à 1035 mm" },
+                    { label: "Poids", value: "Environ 15,2 kg (17,1 kg selon la notice, toutes pièces)" },
+                    { label: "Poids max. utilisateur", value: "130 kg" }
+                  ],
+                  options: [
+                    "Kit surbaissé (assise à 42 cm)",
+                    "Double main courante (propulsion d'un seul bras)",
+                    "V-Drive (assistance motorisée)",
+                    "Repose-jambes, sangle cale-pieds, sangle d'appui-mollets",
+                    "Appui-tête, selle d'abduction, porte-canne",
+                    "Dossier et assise anatomiques, coussins gel",
+                    "Autres versions : V500 30° (dossier inclinable) et V500 Light"
+                  ],
+                  pros: [
+                    "Bon rapport réglages / prix pour un fauteuil de base",
+                    "Six largeurs d'assise, jusqu'à 130 kg",
+                    "Large gamme d'options de la série V"
+                  ],
+                  cons: [
+                    "Dossier fixe de 400 mm : maintien limité du haut du tronc",
+                    "Plus lourd que le V500 Light",
+                    "Usure des coutures d'assise signalée par une utilisatrice (avis isolé)",
+                    "Photo issue d'un site distributeur ; adresse de la page fabricant à vérifier"
+                  ],
+                  colors: [
+                    { name: "Bleu", hex: "#1F4E9C" },
+                    { name: "Rouge", hex: "#C8102E" }
+                  ]
+                }
+              },
+              {
                 id: 'vermeiren-v500-30',
                 name: 'Vermeiren V500 30°',
                 description: "Fauteuil roulant manuel léger et pliant, à dossier inclinable jusqu'à 30° (4 positions), pour un usage temporaire ou permanent, en intérieur comme en extérieur. Barre de poussée amovible, profondeur d'assise réglable en continu, repose-pieds et accoudoirs amovibles. Pour une propulsion autonome ou une poussée par un accompagnateur.",
@@ -7166,6 +7221,58 @@ export const CATEGORIES: Category[] = [
                                         { "name": "Rose satin", "hex": "#E6A8D7" },
                                         { "name": "Orange solaire", "hex": "#FF6600" }
                   ]
+                }
+              },
+              {
+                id: 'sunrise-medical-quickie-xenon-2',
+                name: 'Sunrise Medical QUICKIE Xenon²',
+                description: "Version à potences fixes du Xenon² : le plus léger (dès 8,8 kg) et le plus rigide à la conduite de la gamme. Fauteuil pliant ultra-léger au look de fauteuil rigide, grâce à un croisillon unique caché sous l'assise. Pour une personne active qui propulse seule et veut un fauteuil pliant facile à charger en voiture. Crash-testé.",
+                imageUrl: 'https://www.sunrisemedical.co.uk/getmedia/f45ebd58-cb2e-4287-8f91-6eccbb61f6e8/Xenon2-FF-Product-image-1',
+                manufacturerUrl: 'https://www.sunrisemedical.co.uk/wheelchairs/quickie/lightweight-wheelchairs/xenon-2',
+                isPediatric: true,
+                isBariatric: false,
+                details: {
+                  presentation: [
+                    "Fauteuil roulant pliant ultra-léger à potences fixes : châssis épuré, rigide à la conduite, proche d'un fauteuil à châssis fixe.",
+                    "À partir de 8,8 kg : le plus léger des trois versions Xenon² (Xenon², Xenon² SA à potences escamotables, Xenon² Hybrid à châssis renforcé).",
+                    "Croisillon unique intégré sous l'assise : on ne le voit presque pas et le fauteuil se plie de façon très compacte.",
+                    "Pliage autobloquant : le fauteuil reste maniable une fois plié.",
+                    "Nombreux réglages : hauteur d'assise avant et arrière, angle du dossier, carrossage, centre de gravité.",
+                    "Crash-testé selon ISO 7176-19 : utilisable comme siège dans un véhicule."
+                  ],
+                  specs: [
+                    { label: "Catégorie LPPR", value: "FRMC (fiche CERAHTEC 25-118)" },
+                    { label: "Largeur d'assise", value: "32 à 50 cm (CERAHTEC)" },
+                    { label: "Profondeur d'assise", value: "34 à 50 cm" },
+                    { label: "Hauteur d'assise avant", value: "43 à 55 cm" },
+                    { label: "Hauteur d'assise arrière", value: "37 à 50 cm" },
+                    { label: "Hauteur du dossier", value: "25 à 47,5 cm" },
+                    { label: "Angle du dossier", value: "75° à 103°, par pas de 4°" },
+                    { label: "Carrossage", value: "0°, 2° ou 4°" },
+                    { label: "Poids total", value: "À partir de 8,8 kg" },
+                    { label: "Poids max. utilisateur", value: "110 kg" },
+                    { label: "Crash test", value: "Oui, ISO 7176-19" },
+                    { label: "Type de châssis", value: "Pliant, potences fixes" }
+                  ],
+                  options: [
+                    "Toiles de dossier EXO avec galon de couleur",
+                    "5 couleurs d'anodisation pour les fourches et les roues avant",
+                    "Plus de 20 coloris de châssis",
+                    "3e roue Empulse F55, assistance électrique Empulse M90",
+                    "Autres versions : Xenon² SA (potences escamotables) et Xenon² Hybrid"
+                  ],
+                  pros: [
+                    "Très léger, facile à charger seul dans une voiture",
+                    "Conduite rigide et réactive pour un fauteuil pliant",
+                    "Large plage de largeurs d'assise, utilisable chez l'adolescent comme chez l'adulte"
+                  ],
+                  cons: [
+                    "Poids max. limité à 110 kg",
+                    "Potences fixes : transferts et approche des tables moins faciles qu'avec la version SA",
+                    "Le Xenon² SA est arrêté depuis fin novembre 2026 (successeur QS7 X) : vérifier la disponibilité de cette version auprès de Sunrise Medical",
+                    "Page fabricant consultée en version anglaise (UK)"
+                  ],
+                  colors: []
                 }
               },
               {
@@ -11503,7 +11610,7 @@ export const CATEGORIES: Category[] = [
             models: [
               {
                 id: 'dhcare-rea-clematis-pro',
-                name: 'DHCare Rea Clematis Pro',
+                name: 'DHCare Rea Clematis Pro Configuré',
                 description: "Fauteuil roulant de confort conçu pour améliorer le confort et l'ergonomie de l'utilisateur et de la tierce personne. Inspiré du célèbre Rea Clematis, il apporte confort, stabilité et sécurité, avec de série un dossier souple et le coussin de dossier Laguna pour une meilleure immersion. Conçu pour minimiser le cisaillement et mieux redistribuer les points de pression : bascule à translation jusqu'à 25° et inclinaison du dossier à 30° de série. Châssis compact optimisé pour l'intérieur, jusqu'à 135 kg.",
                 imageUrl: 'https://www.dhcare.fr/sites/fr/files/styles/category_image_800x550/public/csv_migration/pictures/MPIC014369_CLEMATIS-PRO-CV183.jpg?itok=eHHDLN05',
                 manufacturerUrl: 'https://www.dhcare.fr/fr/fauteuil-roulant-manuel/fauteuil-roulant-de-confort/fauteuil-roulant-confort-rea-clematis-pro',
@@ -14589,6 +14696,57 @@ export const CATEGORIES: Category[] = [
                   colors: [
                     { name: "Noir carbone", hex: "#1A1A1A" },
                     { name: "Blanc", hex: "#F8F9FA" }
+                  ]
+                }
+              },
+              {
+                id: 'pride-jazzy-carbon-27x',
+                name: 'Pride Jazzy Carbon 27X',
+                description: "Fauteuil roulant électrique pliant en fibre de carbone, encore plus léger que le Jazzy Carbon : 12,5 kg sans batterie. Le châssis en X se plie à la verticale en un bloc compact, facile à charger dans un coffre. Batterie lithium acceptée en avion (selon la compagnie). Pour des trajets courts et les voyages, chez une personne qui marche peu ou pas et veut un fauteuil électrique facile à transporter.",
+                imageUrl: 'https://www.pridemobility.com/jazzy-power-chairs/jazzy-carbon-27x/images/jazzy-carbon-27x-lifestyle.jpg',
+                manufacturerUrl: 'https://www.pridemobility.com/jazzy-power-chairs/jazzy-carbon-27x/',
+                isPediatric: false,
+                isBariatric: false,
+                details: {
+                  presentation: [
+                    "Châssis en fibre de carbone : 12,5 kg sans batterie (batterie : 1,6 kg).",
+                    "Pliage vertical du châssis en X : bloc compact de 104 × 30 × 76 cm environ, facile à ranger et à transporter.",
+                    "Accoudoirs relevables en carbone et dossier repliable.",
+                    "Joystick programmable à connexion rapide.",
+                    "Batterie lithium 24 V 10 Ah conforme aux exigences des compagnies aériennes (à vérifier avant chaque vol).",
+                    "Freinage régénératif et électromagnétique ; coussin et ceinture pelvienne fournis."
+                  ],
+                  specs: [
+                    { label: "Catégorie LPPR", value: "FRE classe A (fiche CERAHTEC 26-034)" },
+                    { label: "Largeur d'assise", value: "380, 400, 420 ou 440 mm (CERAHTEC)" },
+                    { label: "Poids max. utilisateur", value: "125 kg" },
+                    { label: "Poids sans batterie", value: "12,5 kg (batterie : 1,6 kg)" },
+                    { label: "Vitesse maximale", value: "6 km/h" },
+                    { label: "Autonomie", value: "Jusqu'à 13 km" },
+                    { label: "Batterie", value: "Lithium 24 V 10 Ah" },
+                    { label: "Moteur", value: "24 V, 150 W" },
+                    { label: "Roues", value: "Avant 7'' ; arrière 10''" },
+                    { label: "Garde au sol", value: "7,6 cm" },
+                    { label: "Rayon de braquage", value: "90 cm" },
+                    { label: "Dimensions", value: "Longueur 104 cm, largeur 58 cm" }
+                  ],
+                  options: [
+                    "Repose-pieds réglables",
+                    "Rangement avec porte-gobelet"
+                  ],
+                  pros: [
+                    "Un des fauteuils électriques les plus légers du marché",
+                    "Pliage très compact, transport facile en voiture ou en avion",
+                    "Largeurs d'assise de 38 à 44 cm"
+                  ],
+                  cons: [
+                    "Autonomie courte (13 km) et une seule batterie de 10 Ah",
+                    "Pas de suspension, petites roues : réservé aux sols réguliers",
+                    "Garde au sol faible (7,6 cm) : trottoirs et seuils à éviter",
+                    "Documentation fabricant en anglais (site américain)"
+                  ],
+                  colors: [
+                    { name: "Noir", hex: "#000000" }
                   ]
                 }
               }
@@ -23604,7 +23762,7 @@ export const CATEGORIES: Category[] = [
             models: [
               {
                 id: "schuchmann-momo",
-                name: "Schuchmann Momo",
+                name: "Schuchmann Momo (Momo Essentiel)",
                 description: "Tricycle thérapeutique pour enfants et adolescents, enjambement très bas (dès 18 cm) et personnalisation quasi infinie : supports de tronc, bassin et tête, aide au pédalage, assistance E-Drive. Cadres de 12 à 26 pouces.",
                 imageUrl: "https://schuchmann.fr/wp-content/uploads/2025/11/Vorlage_Hintergrund-momo_FR_2025.jpg",
                 manufacturerUrl: "https://schuchmann.fr/produit/momo-tricycle/",
