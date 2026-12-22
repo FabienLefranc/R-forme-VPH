@@ -169,6 +169,34 @@ export const UPCOMING_EVENTS: UpcomingEvent[] = [
     lieu: 'Lille Grand Palais · entrée gratuite',
     url: 'https://www.autonomic-expo.com/salon/autonomic-lille-europe',
   },
+  {
+    date: '2027-03-24',
+    dateFin: '2027-03-25',
+    nom: 'Autonomic Atlantique',
+    lieu: 'Bordeaux · Parc des Expositions, hall 1',
+    url: 'https://www.autonomic-expo.com/salon/autonomic-atlantique',
+  },
+  {
+    date: '2027-06-01',
+    dateFin: '2027-06-03',
+    nom: 'Autonomic Paris',
+    lieu: 'Paris Expo Porte de Versailles, hall 4',
+    url: 'https://www.autonomic-expo.com/salon/autonomic-paris',
+  },
+  {
+    date: '2027-10-20',
+    dateFin: '2027-10-21',
+    nom: 'Autonomic Grand Est',
+    lieu: 'Strasbourg · Parc des Expositions, hall 1',
+    url: 'https://www.autonomic-expo.com/salon/autonomic-grand-est',
+  },
+  {
+    date: '2027-12-01',
+    dateFin: '2027-12-02',
+    nom: 'Autonomic Méditerranée',
+    lieu: 'Marseille · Parc Chanot, hall 1',
+    url: 'https://www.autonomic-expo.com/salon/autonomic-mediterranee',
+  },
 ];
 
 // ─────────────────────────────────────────────────────────────────────────────
