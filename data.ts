@@ -3139,6 +3139,73 @@ export const CATEGORIES: Category[] = [
             name: "Vermeiren",
             models: [
               {
+                id: "vermeiren-v300",
+                name: "Vermeiren V300",
+                description: "Fauteuil roulant manuel pliant en aluminium, version à dossier fixe de la gamme V300. Pour un usage temporaire ou permanent, en propulsion autonome ou poussé par un accompagnant. Assise réglable en hauteur et en profondeur, accoudoirs et repose-pieds amovibles. Six largeurs d'assise de 39 à 50 cm, jusqu'à 130 kg. Testé au crash-test ISO 7176-19 : utilisable comme siège passager dans un véhicule équipé.",
+                imageUrl: "https://www.france-biomedical-confort.eu/medias/picts/boutique/2000x2000/v300-c80-tdsu.jpg",
+                manufacturerUrl: "https://www.vermeiren.fr/product/brochure.nsf/O/886957A6814B588EC1257F72002A57BF/$FILE/V300.pdf",
+                isPediatric: false,
+                isBariatric: false,
+                details: {
+                  presentation: [
+                    "Fauteuil roulant manuel pliant, châssis aluminium et toile nylon, pour un usage temporaire ou permanent.",
+                    "Dossier fixe (le V300 30° est la version à dossier inclinable).",
+                    "Hauteur d'assise réglable de 44 à 53 cm et profondeur d'assise réglable.",
+                    "Assise et dossier réglables en tension.",
+                    "Accoudoirs amovibles et rabattables, réglables en hauteur, manchettes réglables en profondeur.",
+                    "Repose-pieds amovibles et escamotables, palettes inclinables.",
+                    "Roues arrière à démontage rapide.",
+                    "Crash-test ISO 7176-19 réussi : siège passager face à la route, avec arrimage 4 points et ceinture 3 points."
+                  ],
+                  specs: [
+                    { label: "Catégorie LPPR", value: "FRM" },
+                    { label: "Largeur d'assise", value: "390, 420, 440, 460, 480 ou 500 mm" },
+                    { label: "Profondeur d'assise", value: "440 à 520 mm" },
+                    { label: "Hauteur d'assise", value: "440 à 530 mm" },
+                    { label: "Hauteur du dossier", value: "420 mm" },
+                    { label: "Angle du dossier", value: "5°" },
+                    { label: "Largeur totale", value: "600 à 710 mm (selon la largeur d'assise)" },
+                    { label: "Longueur totale", value: "1040 mm" },
+                    { label: "Dimensions plié", value: "1020 x 320 mm, hauteur 850 à 940 mm" },
+                    { label: "Poids total", value: "17,7 kg" },
+                    { label: "Poids de la pièce la plus lourde", value: "10 kg" },
+                    { label: "Poids max. utilisateur", value: "130 kg" },
+                    { label: "Diamètre de braquage minimal", value: "1500 mm" },
+                    { label: "Franchissement d'obstacle", value: "60 mm" },
+                    { label: "Stabilité statique", value: "10° en descente, 7° en montée, 18° latéralement" },
+                    { label: "Roues arrière", value: "22'' ou 24''" },
+                    { label: "Roues avant", value: "200 mm" },
+                    { label: "Tolérances", value: "± 15 mm, ± 1,5 kg et ± 1,5°" }
+                  ],
+                  options: [
+                    "Version surbaissée (assise à partir de 39,5 cm)",
+                    "Kit hémiplégique, kit pour personne amputée, version poussette à petites roues arrière",
+                    "Freins à tambour, roues à bandage ou gonflables",
+                    "Repose-jambes, palette monobloc, sangle cale-pieds, sangle appui-mollets",
+                    "Appui-tête, tablette, selle d'abduction, ceintures",
+                    "Dossiers et sièges anatomiques, coussinets gel",
+                    "Barre de poussée, anti-bascule réglable en 7 positions",
+                    "V-Drive (assistance motorisée pour l'accompagnant)"
+                  ],
+                  pros: [
+                    "Utilisable comme siège dans un véhicule adapté, contrairement au V300 30°",
+                    "Six largeurs d'assise, profondeur et hauteur d'assise réglables",
+                    "Accoudoirs et repose-pieds amovibles : transferts facilités",
+                    "Large gamme d'options (hémiplégie, amputation, positionnement)"
+                  ],
+                  cons: [
+                    "Poids de 17,7 kg : lourd à charger seul dans un coffre",
+                    "Dossier fixe de 420 mm : maintien limité du haut du tronc",
+                    "Largeur totale de 600 à 710 mm : à vérifier pour les portes étroites",
+                    "Pour un utilisateur de plus de 130 kg, passer au modèle V300 XL (170 kg)"
+                  ],
+                  colors: [
+                    { name: "Champagne", hex: "#F7E7CE" },
+                    { name: "Bleu", hex: "#1F4E9C" }
+                  ]
+                }
+              },
+              {
                 id: 'vermeiren-v300-30',
                 name: 'Vermeiren V300 30°',
                 description: "Fauteuil roulant manuel léger à dossier inclinable jusqu'à 30°, pour un usage temporaire ou permanent, avec de nombreux réglages (hauteur, largeur et profondeur d'assise, hauteur des accoudoirs). Barre de poussée amovible et accoudoirs réglables, rabattables et amovibles.",
@@ -10653,6 +10720,97 @@ export const CATEGORIES: Category[] = [
             id: "sunrise_medical",
             name: "Sunrise Medical",
             models: [
+              {
+                id: "sunrise-medical-quickie-qs7-r-frma",
+                name: "Sunrise Medical QUICKIE QS7 R",
+                description: "Fauteuil roulant rigide ultra-léger, réglable, qui associe un châssis très léger et un excellent rendement de propulsion à la technologie FrontFold, en option, permettant de le plier de façon compacte. Châssis ouvert en aluminium 7020, soudé à la main, avec tubes ovales brevetés. Existe en versions QS7 R, Hybrid (jusqu'à 140 kg) et Pro.",
+                imageUrl: "https://www.sunrisemedical.co.uk/getmedia/75111bcc-0aaf-4f11-9fca-9aab30078cf5/qs7r-product-image.jpg?width=632",
+                manufacturerUrl: "https://www.sunrisemedical.co.uk/wheelchairs/quickie/lightweight-wheelchairs/quickie-qs7-r",
+                isPediatric: true,
+                isBariatric: true,
+                details: {
+                  presentation: [
+                    "Fauteuil roulant rigide ultra-léger, conçu à partir du design primé du QUICKIE Nitrum, avec un châssis ouvert très léger.",
+                    "Le plus léger des fauteuils rigides réglables de sa catégorie : à partir de 4,9 kg de poids de transport.",
+                    "FrontFold en option : le châssis avant se replie sous l'assise, pour un fauteuil rigide qui se range de façon compacte, sans perdre la rigidité ni la réactivité.",
+                    "Aluminium 7020 haute résistance, traité thermiquement avec la technologie brevetée ShapeLoc : tubes plus fins et plus légers sans perte de résistance.",
+                    "Tubes ovales brevetés : châssis plus rigide avec moins de matière ; l'ovale empêche les composants de tourner, avec moins de pièces mobiles.",
+                    "Châssis soudé à la main en une seule pièce, plus rigide et plus léger.",
+                    "Liaison de roulette réglable dans 3 directions, brevetée, et positionnement optimisé des roulettes : direction précise, bonne maniabilité et stabilité.",
+                    "Dossier rabattable d'une main : barre de déverrouillage standard, ou mécanisme Twist Lock breveté pour plier d'un seul geste.",
+                    "Deux poignées de préhension ergonomiques avec caoutchouc sur le dossier et la traverse, pour soulever le fauteuil en réduisant la fatigue des poignets.",
+                    "Châssis ouvert sous l'assise : avec les roues arrière retirées, le fauteuil se soulève plus près du corps, pour des transferts voiture plus ergonomiques.",
+                    "Détails soignés : éclairage LED intégré, assise « block-and-tackle ».",
+                    "Crash-testé : conforme aux exigences de la norme ISO 7176-19."
+                  ],
+                  specs: [
+                    { label: "Catégorie LPPR", value: "FRMA (aussi inscrit en FRMC)" },
+                    { label: "Largeur d'assise", value: "320 – 500 mm" },
+                    { label: "Profondeur d'assise", value: "340 – 500 mm" },
+                    { label: "Hauteur d'assise avant", value: "400 – 560 mm" },
+                    { label: "Hauteur d'assise arrière", value: "370 – 500 mm" },
+                    { label: "Hauteur du dossier", value: "250 – 450 mm" },
+                    { label: "Longueur", value: "930 mm" },
+                    { label: "Hauteur", value: "1050 mm" },
+                    { label: "Version du châssis", value: "Châssis ouvert, version Hybrid et option Pro" },
+                    { label: "Poids total", value: "À partir de 7,5 kg (châssis ouvert ; 7,2 kg en version Pro) / à partir de 8,4 kg (Hybrid ; 8,1 kg en version Pro)" },
+                    { label: "Poids démonté (sans roues arrière)", value: "À partir de 4,9 kg (châssis ouvert ; 4,6 kg en version Pro) / à partir de 5,8 kg (Hybrid ; 5,5 kg en version Pro)" },
+                    { label: "Poids max. utilisateur", value: "125 kg (QS7 R) / 140 kg (QS7 R Hybrid ; 136 kg avec l'option crash test)" },
+                    { label: "Matière du châssis", value: "Aluminium 7020, soudé à la main" },
+                    { label: "Crash test", value: "ISO 7176-19" }
+                  ],
+                  options: [
+                    "FrontFold : châssis avant repliable sous l'assise, pour un fauteuil rigide compact",
+                    "QS7 R Hybrid : châssis renforcé et tubes inférieurs relevés, jusqu'à 140 kg",
+                    "Option châssis Pro (QS7 R et Hybrid) : dossier soudé et fusées d'axe soudées, pour réduire le poids et les pièces mobiles",
+                    "Dossier rabattable : barre de déverrouillage standard ou Twist Lock breveté",
+                    "Éclairage LED intégré",
+                    "22 coloris de châssis",
+                    "Option crash test (avec poids max. de 136 kg pour la version Hybrid)",
+                    "Compatible avec les dossiers JAY, les coussins JAY et les systèmes d'assistance Empulse"
+                  ],
+                  pros: [
+                    "Très léger : 4,9 kg démonté, à partir de 7,5 kg complet.",
+                    "Châssis rigide en aluminium 7020, soudé à la main, avec des tubes ovales brevetés : grande rigidité et bon rendement de propulsion.",
+                    "FrontFold en option : se range de façon compacte, une première pour un fauteuil rigide réglable.",
+                    "Dossier rabattable d'une main, avec le mécanisme Twist Lock en option.",
+                    "Poignées de préhension ergonomiques et châssis ouvert : levage plus facile, moins de contraintes sur les épaules.",
+                    "Très configurable : largeurs d'assise de 320 à 500 mm, liaison de roulette réglable dans 3 directions, positionnement de la roue arrière.",
+                    "Crash-testé (ISO 7176-19), éclairage LED intégré et 22 coloris."
+                  ],
+                  cons: [
+                    "Poids max. utilisateur de 125 kg en version standard (140 kg seulement en version Hybrid, 136 kg avec l'option crash test).",
+                    "Châssis rigide : les roues arrière doivent être retirées pour le transport.",
+                    "Pliage compact seulement avec l'option FrontFold.",
+                    "Toutes les options ne sont pas compatibles avec toutes les configurations.",
+                    "Fauteuil réglable et configurable : mesures précises nécessaires à la commande."
+                  ],
+                  colors: [
+                    { name: "Noir mat", hex: "#1E1E1E" },
+                    { name: "Noir gloss", hex: "#0A0A0A" },
+                    { name: "Anthracite mat", hex: "#293133" },
+                    { name: "Blanc éclat", hex: "#F8F9FA" },
+                    { name: "Gris argenté", hex: "#C0C0C0" },
+                    { name: "Gris brume", hex: "#B0C4DE" },
+                    { name: "Sable du désert (mat)", hex: "#D2B48C" },
+                    { name: "Kaki", hex: "#4B5320" },
+                    { name: "Midnight blue", hex: "#191970" },
+                    { name: "Bleu royal", hex: "#4169E1" },
+                    { name: "Rouge Scarlet", hex: "#FF2400" },
+                    { name: "Red pepper", hex: "#E32636" },
+                    { name: "Turbo green", hex: "#00D27A" },
+                    { name: "Violet mystique", hex: "#4B0082" },
+                    { name: "Jaune vitesse", hex: "#FFD700" },
+                    { name: "Vert olive (mat)", hex: "#556B2F" },
+                    { name: "Bleu saphir (mat)", hex: "#0F52BA" },
+                    { name: "Océan brillant", hex: "#006994" },
+                    { name: "Rouge cerise (mat)", hex: "#800020" },
+                    { name: "Pink power", hex: "#FF1493" },
+                    { name: "Rose satin", hex: "#E6A8D7" },
+                    { name: "Orange solaire", hex: "#FF6600" }
+                  ]
+                }
+              },
             {
                 id: 'sunrise-medical-quickie-krypton-r',
                 name: 'QUICKIE Krypton R',
@@ -14127,6 +14285,63 @@ export const CATEGORIES: Category[] = [
             name: "Ergoflix",
             models: [
               {
+                id: "ergoflix-lx-classe-a",
+                name: "ergoflix LX",
+                description: "Fauteuil roulant électrique pliable, avec coussin à mémoire de forme, éclairage intégré et grandes roues arrière pour franchir les petits obstacles en extérieur. Il se plie en quelques secondes pour le coffre. Assise de 35 à 44 cm, jusqu'à 145 kg, jusqu'à 20 km d'autonomie avec deux batteries. Le LX est inscrit en classe A et en classe B selon la version.",
+                imageUrl: "https://shop.ergoflix.fr/media/11/26/85/1721138552/ergoflix-LX-rouge.png",
+                manufacturerUrl: "https://ergoflix.fr/ergoflix-lx/",
+                isPediatric: true,
+                isBariatric: true,
+                details: {
+                  presentation: [
+                    "Version classe A du LX (la version D09LX est inscrite en classe B).",
+                    "Pliage en quelques secondes.",
+                    "Grandes roues arrière motrices, roues avant increvables de 8\".",
+                    "Joystick installable à droite ou à gauche.",
+                    "Batteries lithium-ion amovibles d'une main, certifiées pour l'avion, rechargées en 3 heures.",
+                    "Accoudoirs relevables pour les transferts latéraux et l'approche des tables.",
+                    "Dossier réglable en hauteur sur 4 positions."
+                  ],
+                  specs: [
+                    { label: "Catégorie LPPR", value: "FRE classe A" },
+                    { label: "Largeurs d'assise", value: "35, 40, 42 ou 44 cm" },
+                    { label: "Hauteur du dossier", value: "48 à 55 cm (4 positions)" },
+                    { label: "Poids (sans batteries)", value: "25,1 kg" },
+                    { label: "Poids maximal utilisateur", value: "145 kg" },
+                    { label: "Autonomie", value: "jusqu'à 20 km (2 batteries pleines)" },
+                    { label: "Vitesse maximale", value: "6 km/h" },
+                    { label: "Pente maximale", value: "12° (21 %)" },
+                    { label: "Franchissement d'obstacle", value: "5 cm" },
+                    { label: "Roues avant", value: "8\" increvables" },
+                    { label: "Épaisseur du coussin standard", value: "8 cm" },
+                    { label: "Garantie", value: "3 ans" }
+                  ],
+                  options: [
+                    "Coussin Softline de 12 cm d'épaisseur",
+                    "Commande pour tierce personne",
+                    "Pantographe pour module de commande",
+                    "Appui-tête réglable",
+                    "Support multifonction (téléphone, sac, rétroviseur)"
+                  ],
+                  pros: [
+                    "Quatre largeurs d'assise, dès 35 cm",
+                    "Charge utilisateur de 145 kg",
+                    "Pliage rapide pour le coffre",
+                    "Batteries amovibles, certifiées pour l'avion"
+                  ],
+                  cons: [
+                    "25,1 kg sans batteries : difficile à soulever seul",
+                    "Autonomie de 20 km avec deux batteries, donc réduite avec une seule",
+                    "Dimensions hors tout non indiquées par le fabricant : à mesurer pour les portes et le coffre",
+                    "Deux versions (classe A et classe B) : préciser la bonne sur la prescription"
+                  ],
+                  colors: [
+                    { name: "Rouge", hex: "#C8102E" },
+                    { name: "Blanc", hex: "#F5F5F5" }
+                  ]
+                }
+              },
+              {
                 id: 'ergoflix-flixone',
                 name: 'ergoflix FlixOne',
                 description: "Fauteuil roulant électrique pliable essentiel et accessible, léger (22,7 kg sans batterie) et compact : il se plie en 3 secondes, d'une seule main, et se glisse dans le coffre d'une voiture. Jusqu'à 20 km d'autonomie en intérieur comme en extérieur, jusqu'à 120 kg, suspension intégrée, pneus increvables et assise confortable à 55 cm. Commande intuitive à monter à droite ou à gauche.",
@@ -16596,6 +16811,121 @@ export const CATEGORIES: Category[] = [
             name: "Pride Mobility",
             models: [
               {
+                id: "pride-jazzy-air-2-classe-b",
+                name: "Pride JAZZY AIR 2.0",
+                description: "Fauteuil roulant électrique à roues motrices centrales, avec une assise qui s'élève de 30 cm en 11 secondes, même en roulant. Les suspensions autobloquantes gardent la stabilité et la même vitesse (5,6 km/h) assise haute ou basse. Pour parler à hauteur des yeux et attraper les objets en hauteur. Jusqu'à 27 km d'autonomie et 136 kg. Inscrit en classe A et en classe B.",
+                imageUrl: "https://www.pridemobility.fr/wp-content/uploads/sites/16/2018/02/jazzy-air2.png",
+                manufacturerUrl: "https://www.pridemobility.fr/produits/jazzy-air/",
+                isPediatric: false,
+                isBariatric: false,
+                details: {
+                  presentation: [
+                    "Assise élevable de 30 cm en 11 secondes, utilisable en roulant.",
+                    "Suspensions autobloquantes : même vitesse maximale en position haute ou basse.",
+                    "Roues motrices centrales et suspension Active-Trac, en intérieur comme en extérieur.",
+                    "Accoudoirs réglables en angle, hauteur et profondeur, dossier inclinable, appui-tête réglable.",
+                    "Palette centrale relevable et réglable en angle.",
+                    "Feux LED et compartiment de rangement sous le siège."
+                  ],
+                  specs: [
+                    { label: "Catégorie LPPR", value: "FRE classe B (aussi inscrit en classe A)" },
+                    { label: "Élévation de l'assise", value: "Jusqu'à 30 cm en 11 secondes" },
+                    { label: "Largeur d'assise", value: "40, 45 ou 50 cm" },
+                    { label: "Profondeur d'assise", value: "40 à 55 cm selon la largeur (réglable sur 5 cm)" },
+                    { label: "Largeur de la base", value: "58,4 cm" },
+                    { label: "Longueur de la base", value: "104 cm" },
+                    { label: "Rayon de giration", value: "50,8 cm" },
+                    { label: "Poids du fauteuil", value: "À partir de 106 kg (selon configuration)" },
+                    { label: "Poids max. utilisateur", value: "136 kg" },
+                    { label: "Vitesse maximale", value: "Jusqu'à 5,6 km/h, assise haute ou basse" },
+                    { label: "Autonomie", value: "Jusqu'à 27 km" },
+                    { label: "Batteries", value: "2 x 40 Ah" },
+                    { label: "Roues motrices", value: "10'' anti-crevaison" },
+                    { label: "Garde au sol", value: "2,54 cm au moteur" }
+                  ],
+                  options: [
+                    "Accoudoirs réglables (angle, hauteur, profondeur)",
+                    "Dossier inclinable, appui-tête réglable",
+                    "Palette centrale relevable et réglable en angle",
+                    "Assises de plusieurs tailles"
+                  ],
+                  pros: [
+                    "Élévation de 30 cm utilisable en roulant",
+                    "Base étroite (58,4 cm) et rayon de giration court",
+                    "Stabilité conservée en position haute",
+                    "Jusqu'à 27 km d'autonomie"
+                  ],
+                  cons: [
+                    "À partir de 106 kg : transport en véhicule adapté",
+                    "Vitesse limitée à 5,6 km/h",
+                    "Garde au sol faible (2,54 cm au moteur) : prudence sur sol irrégulier",
+                    "Inscrit en classe A et en classe B au CERAHTEC, bon de commande fabricant en classe A : préciser la classe avec le revendeur"
+                  ],
+                  colors: [
+                    { name: "Blanc pearl white", hex: "#F0EAD6" },
+                    { name: "Noir onyx black", hex: "#1A1A1A" },
+                    { name: "Rose pink topaz", hex: "#E6A8D7" },
+                    { name: "Bleu sapphire blue", hex: "#0F52BA" },
+                    { name: "Gris silver", hex: "#C0C0C0" },
+                    { name: "Rouge garnet red", hex: "#800020" }
+                  ]
+                }
+              },
+              {
+                id: "pride-sixi-hybrid-classe-b",
+                name: "Pride Sixi Hybrid",
+                description: "Fauteuil roulant électrique à châssis manuel pliant, avec roues motorisées amovibles et joystick détachable. Entièrement démontable, sa pièce la plus lourde pèse 11 kg, ce qui facilite le chargement en voiture. Six roues au contact du sol et suspensions pour franchir jusqu'à 13 cm. Vitesse de 8 km/h, jusqu'à 17 km d'autonomie et 125 kg.",
+                imageUrl: "https://www.pridemobility.fr/wp-content/uploads/sites/16/2018/02/SIXI-HYBRID-PROFIL-1.png",
+                manufacturerUrl: "https://www.pridemobility.fr/produits/sixi-hybrid/",
+                isPediatric: false,
+                isBariatric: false,
+                details: {
+                  presentation: [
+                    "Châssis pliant, roues motorisées amovibles et joystick détachable.",
+                    "Deux moteurs brushless 24 V, électronique VR2 programmable.",
+                    "Six roues en contact permanent avec le sol pour la stabilité.",
+                    "Suspensions brevetées : trottoirs jusqu'à 13 cm.",
+                    "Inclinaison de l'assise réglable de -5° à +10°, dossier de 80° à 110°."
+                  ],
+                  specs: [
+                    { label: "Catégorie LPPR", value: "FRE classe B" },
+                    { label: "Largeur d'assise", value: "40, 45 ou 50 cm" },
+                    { label: "Profondeur d'assise", value: "40 à 50 cm" },
+                    { label: "Hauteur d'assise", value: "45 ou 48 cm" },
+                    { label: "Hauteur du dossier", value: "45 à 51 cm (5 positions)" },
+                    { label: "Inclinaison du dossier", value: "80° à 110°" },
+                    { label: "Dimensions hors tout (assise 45 cm)", value: "Longueur 77 cm ; largeur 71 cm" },
+                    { label: "Rayon de giration", value: "90 cm" },
+                    { label: "Vitesse maximale", value: "8 km/h" },
+                    { label: "Autonomie", value: "Jusqu'à 17 km" },
+                    { label: "Batterie", value: "Lithium 12 Ah, chargeur 2 A" },
+                    { label: "Roues", value: "Arrière 22'' pneumatiques motorisées ; avant 6''" },
+                    { label: "Poids de la pièce la plus lourde", value: "11 kg" },
+                    { label: "Poids max. utilisateur", value: "125 kg" }
+                  ],
+                  options: [
+                    "Joystick à droite ou à gauche",
+                    "Accoudoirs réglables, demi-tablette",
+                    "Repose-pieds séparés, appui-mollets",
+                    "Dossier souple réglable en tension ou dossier Stealth ADI",
+                    "Coussins Stealth, butée d'abduction, ceintures et harnais",
+                    "Appuis-tête Essentiel, Contour ou Original"
+                  ],
+                  pros: [
+                    "Se plie et se démonte : 11 kg pour la pièce la plus lourde",
+                    "Bon franchissement grâce aux six roues et aux suspensions",
+                    "Vitesse de 8 km/h",
+                    "Large choix d'éléments de positionnement"
+                  ],
+                  cons: [
+                    "Autonomie de 17 km, juste pour de longues sorties",
+                    "Largeur hors tout de 71 cm pour une assise de 45 cm : à vérifier pour les portes",
+                    "Classe B au CERAHTEC, mais bon de commande du fabricant en classe A : préciser la classe avec le revendeur avant la prescription"
+                  ],
+                  colors: []
+                }
+              },
+              {
                 id: "pride-edge-2-0-tb-flex",
                 name: "Pride Mobility EDGE 2.0 TB-FLEX",
                 description: "Fauteuil roulant électrique à motorisation centrale pour les utilisateurs les plus actifs, avec d'excellentes performances de conduite en extérieur et un bon franchissement. Jusqu'à 10 km/h, électronique QLNES (Quantum Logic Next Generation) réactive et personnalisable, assise TRU-Balance® Flex pour un positionnement sur mesure.",
@@ -17817,6 +18147,60 @@ export const CATEGORIES: Category[] = [
                 }
               },
               {
+                id: "pride-mobility-outback-frep-a",
+                name: "Pride Mobility Outback",
+                description: "Fauteuil électrique tout-terrain à quatre roues motrices, pour sentiers, sable, herbe et graviers. Suspension indépendante SRS, pneus 15″ pneumatiques, électronique Q-Logic 3 et assise Tru-Balance 3, avec élévation en option. Jusqu'à 35 km d'autonomie et 136 kg. Inscrit dans les trois classes FREP (A, B et C).",
+                imageUrl: "https://www.pridemobility.fr/wp-content/uploads/sites/16/2018/02/Outback_Cadet_Left-1024x1024.jpg",
+                manufacturerUrl: "https://www.pridemobility.fr/produits/outback/",
+                isPediatric: false,
+                isBariatric: false,
+                details: {
+                  presentation: [
+                    "Quatre roues motrices, quatre moteurs, transmission 4x4.",
+                    "Suspension indépendante SRS et pneus 15″ pneumatiques.",
+                    "Assise Tru-Balance 3, en version standard ou avec lift.",
+                    "Éclairage LED de série."
+                  ],
+                  specs: [
+                    { label: "Catégorie LPPR", value: "FREP classe A (aussi inscrit en classes B et C)" },
+                    { label: "Largeur d'assise", value: "40,6 à 55,8 cm" },
+                    { label: "Profondeur d'assise", value: "40,6 à 55,8 cm" },
+                    { label: "Hauteur d'assise", value: "48,2, 50,8 ou 53,3 cm" },
+                    { label: "Vitesse maximale", value: "9,66 km/h" },
+                    { label: "Autonomie", value: "jusqu'à 35 km" },
+                    { label: "Poids maximal utilisateur", value: "136 kg" },
+                    { label: "Garde au sol", value: "12,49 cm (moteur)" },
+                    { label: "Batteries", value: "2 x 95 Ah" },
+                    { label: "Largeur hors-tout", value: "73,15 cm" },
+                    { label: "Longueur hors-tout", value: "106,68 cm" },
+                    { label: "Roues", value: "15\" pneumatiques" },
+                    { label: "Poids du fauteuil", value: "à partir de 225 kg" }
+                  ],
+                  options: [
+                    "Assise Tru-Balance 3 avec lift",
+                    "Caméra de recul",
+                    "Commandes adaptées (menton, tête), Bluetooth et infrarouge"
+                  ],
+                  pros: [
+                    "Stabilité et adhérence en terrain accidenté",
+                    "Assise très personnalisable",
+                    "Autonomie jusqu'à 35 km"
+                  ],
+                  cons: [
+                    "Poids de 225 kg et plus : véhicule de transport adapté nécessaire",
+                    "Largeur de 73 cm : passage difficile dans un intérieur étroit",
+                    "Classe A au CERAHTEC, mais bon de commande du fabricant en classe C : préciser la classe avec le revendeur avant la prescription"
+                  ],
+                  colors: [
+                    { name: "Camouflage blanc", hex: "#D9DAD3" },
+                    { name: "Tan", hex: "#C2A878" },
+                    { name: "Camouflage désert", hex: "#A89468" },
+                    { name: "Cadet", hex: "#5F7186" },
+                    { name: "Camouflage noir", hex: "#2B2C2B" }
+                  ]
+                }
+              },
+              {
                 id: "pride-edge-3-pediatrique-stretto",
                 name: "Pride Mobility Edge 3 Pédiatrique (Stretto)",
                 description: "Version pédiatrique de l'Edge 3 Stretto, fauteuil électrique multipositions à roues motrices centrales, adaptable aux enfants et adolescents. Base ultra-étroite, suspension SRS, lift iLevel jusqu'à 30 cm en roulant à 5,6 km/h et assise TRU-Balance® 3 évolutive qui suit la croissance.",
@@ -18267,6 +18651,65 @@ export const CATEGORIES: Category[] = [
                     { name: "Or mat", hex: "#B89B4A" },
                     { name: "Noir brillant", hex: "#0D0D0D" },
                     { name: "Blanc brillant", hex: "#F5F5F5" }
+                  ]
+                }
+              },
+              {
+                id: "dietz-sango-advanced-junior",
+                name: "Dietz Power SANGO Advanced Junior (FWD / RWD / MWD)",
+                description: "Fauteuil électrique multi-position pour enfant : la base du SANGO Advanced avec l'assise évolutive SEGO Junior (32 ou 37 cm de large). Pour un usage intérieur et extérieur, il est plus stable que le Slimline Junior. Disponible en traction, propulsion ou roues centrales (5 ou 6 roues). L'assise peut être remplacée par une assise adulte quand l'enfant grandit. Jusqu'à 75 kg.",
+                imageUrl: "https://dietz-group.com/wp-content/uploads/DIETZ_Power_wheelchair_SANGO_advanced_junior_lift_RWD_black_perspective_mirroring_a_1200.jpg",
+                manufacturerUrl: "https://dietz-group.com/en/powered-wheelchairs/sango-junior/",
+                isPediatric: true,
+                isBariatric: false,
+                details: {
+                  presentation: [
+                    "Base SANGO Advanced avec assise SEGO Junior évolutive.",
+                    "Trois motricités : FWD, RWD ou MWD (5 ou 6 roues).",
+                    "L'assise peut évoluer vers une assise SANGO adulte.",
+                    "Lift électrique jusqu'à 300 mm en option.",
+                    "Crash-test ISO 7176-19 : transport de l'enfant dans son fauteuil possible."
+                  ],
+                  specs: [
+                    { label: "Catégorie LPPR", value: "FREP classe B" },
+                    { label: "Poids maximal utilisateur", value: "75 kg" },
+                    { label: "Largeur d'assise", value: "320 ou 370 mm" },
+                    { label: "Profondeur d'assise", value: "300 à 400 mm" },
+                    { label: "Hauteur d'assise", value: "390 à 480 mm" },
+                    { label: "Hauteur du dossier", value: "300, 350 ou 400 mm" },
+                    { label: "Bascule d'assise électrique", value: "45° ou 52°" },
+                    { label: "Inclinaison du dossier", value: "30° ou 45°" },
+                    { label: "Lift", value: "300 mm (option)" },
+                    { label: "Largeur hors-tout", value: "615 à 700 mm" },
+                    { label: "Longueur totale", value: "980 à 1410 mm selon la motricité" },
+                    { label: "Poids avec batteries", value: "144,5 à 148,5 kg" },
+                    { label: "Vitesse maximale", value: "6 ou 10 km/h" },
+                    { label: "Autonomie", value: "30 km (théorique)" },
+                    { label: "Pente maximale de sécurité", value: "6° en FWD, 10° en RWD et MWD" },
+                    { label: "Franchissement d'obstacle", value: "60 mm" },
+                    { label: "Batteries", value: "60 ou 76 Ah" }
+                  ],
+                  options: [
+                    "Lift, bascule d'assise, dossier et repose-jambes électriques",
+                    "Suspension des fourches avant (RWD et FWD)",
+                    "Électronique VR2 ou R-Net, commandes spéciales",
+                    "Batteries haute capacité"
+                  ],
+                  pros: [
+                    "Assise évolutive, remplaçable par une assise adulte",
+                    "Choix entre trois motricités",
+                    "Assise basse (39 cm) : utile pour passer sous une table"
+                  ],
+                  cons: [
+                    "Largeur minimale de 61,5 cm, contre 53 cm pour le Slimline Junior : à vérifier pour l'école et le domicile",
+                    "Environ 145 kg : véhicule adapté nécessaire",
+                    "Pente limitée à 6° en version FWD",
+                    "Charge maximale de 75 kg : anticiper la croissance pour un adolescent"
+                  ],
+                  colors: [
+                    { name: "Noir", hex: "#0D0D0D" },
+                    { name: "Blanc", hex: "#F5F5F5" },
+                    { name: "Rouge", hex: "#A5141F" }
                   ]
                 }
               },
@@ -19207,6 +19650,111 @@ export const CATEGORIES: Category[] = [
             id: "logo silver europe",
             name: "Logo Silver Europe",
             models: [
+              {
+                id: "logo-silver-alltrack-m-frep-b",
+                name: "Logo Silver Europe Alltrack M",
+                description: "Fauteuil roulant électrique multi-position à roues motrices centrales (6 roues), pour un usage intérieur et extérieur. Il pivote sur son axe pour manœuvrer dans les petits espaces. Bascule d'assise, dossier, lift de 28 cm et repose-jambes électriques en option. Électronique R-Net et aide à la conduite Smart-Track. Jusqu'à 136 kg.",
+                imageUrl: "https://www.logo-silver.fr/wp-content/uploads/2021/03/Alltrack-M3_front-view_Cobalt-Blue.jpg",
+                manufacturerUrl: "https://www.logo-silver.fr/produits/alltrack-m/",
+                isPediatric: false,
+                isBariatric: false,
+                details: {
+                  presentation: [
+                    "Version multi-position de l'Alltrack M, avec réglages électriques de la posture.",
+                    "Roues motrices centrales : le fauteuil pivote sur son propre axe.",
+                    "Électronique R-Net programmable.",
+                    "Smart-Track : aide au maintien de la trajectoire."
+                  ],
+                  specs: [
+                    { label: "Catégorie LPPR", value: "FREP classe B" },
+                    { label: "Largeurs d'assise", value: "380 à 610 mm" },
+                    { label: "Profondeurs d'assise", value: "380 à 560 mm" },
+                    { label: "Hauteur sol-siège", value: "395 à 475 mm" },
+                    { label: "Bascule d'assise", value: "0° à 50°" },
+                    { label: "Inclinaison du dossier", value: "90° à 160°" },
+                    { label: "Lift", value: "28 cm (option)" },
+                    { label: "Poids total (avec batteries)", value: "180 kg" },
+                    { label: "Poids maximal utilisateur", value: "136 kg" },
+                    { label: "Vitesse maximale", value: "10 km/h" },
+                    { label: "Autonomie", value: "20 km (50 Ah) ou 25 km (70 Ah)" },
+                    { label: "Longueur (sans repose-jambes)", value: "910 mm" },
+                    { label: "Largeur hors tout", value: "600 ou 640 mm" },
+                    { label: "Hauteur", value: "1140 mm" },
+                    { label: "Pente maximale", value: "6°" },
+                    { label: "Franchissement d'obstacle", value: "6 cm" },
+                    { label: "Rayon de braquage", value: "51 à 60 cm selon la configuration" },
+                    { label: "Motorisation", value: "2 x 350 W" },
+                    { label: "Batteries", value: "gel 12 V 50 Ah ou 70 Ah (x 2)" }
+                  ],
+                  options: [
+                    "Bascule d'assise électrique (0° à 50°)",
+                    "Inclinaison électrique du dossier",
+                    "Lift électrique de 28 cm",
+                    "Repose-jambes électriques, individuels ou central",
+                    "Commandes spéciales (Switch-it, Stealth, ASL, MO-VIS)",
+                    "Batteries 70 Ah"
+                  ],
+                  pros: [
+                    "Très maniable en intérieur",
+                    "Bascule, dossier, lift et repose-jambes électriques possibles",
+                    "Grande plage de dimensions d'assise"
+                  ],
+                  cons: [
+                    "180 kg avec batteries : transport adapté nécessaire",
+                    "Pente maximale de 6°",
+                    "Autonomie de 20 à 25 km"
+                  ],
+                  colors: [
+                    { name: "Noir mat onyx", hex: "#16181A" },
+                    { name: "Rouge bonbon", hex: "#D1122B" },
+                    { name: "Habanero", hex: "#E8590C" },
+                    { name: "Bleu cobalt", hex: "#0047AB" },
+                    { name: "Cabernet", hex: "#5A1A2B" },
+                    { name: "Sublime", hex: "#B5D334" },
+                    { name: "Bleu indigo", hex: "#2E3A87" },
+                    { name: "Bubble gum métallique", hex: "#F29CC0" }
+                  ]
+                }
+              },
+              {
+                id: "logo-silver-alltrack-m-hd-frep-b",
+                name: "Logo Silver Europe Alltrack M HD",
+                description: "Version renforcée (Heavy Duty) de l'Alltrack M, à roues motrices centrales, pour les utilisateurs corpulents. Assise réglable jusqu'à 660 mm de large et charge de 180 kg au CERAHTEC. Il garde le principe de l'Alltrack M : six roues, demi-tour sur place et réglages électriques de la posture.",
+                imageUrl: "https://www.logo-silver.fr/wp-content/uploads/2019/02/ALLTRACKM.png",
+                manufacturerUrl: "https://www.logo-silver.fr/produits/alltrack-m/",
+                isPediatric: false,
+                isBariatric: true,
+                details: {
+                  presentation: [
+                    "Version Heavy Duty de l'Alltrack M, en FREP classe B.",
+                    "Roues motrices centrales : pivote sur son axe.",
+                    "Largeur d'assise réglable sur trois plages, de 380 à 660 mm."
+                  ],
+                  specs: [
+                    { label: "Catégorie LPPR", value: "FREP classe B" },
+                    { label: "Poids maximal utilisateur", value: "180 kg" },
+                    { label: "Largeur d'assise", value: "380 à 660 mm" },
+                    { label: "Batteries", value: "70 Ah (2 batteries 12 V)" },
+                    { label: "Chargeur", value: "8 A, externe" },
+                    { label: "Dimensions hors tout", value: "non indiqué" },
+                    { label: "Vitesse et autonomie", value: "non indiqué" }
+                  ],
+                  options: [
+                    "Lift renforcé (ajoute 40 mm à la hauteur d'assise)",
+                    "Roues motrices en 320 x 75 mm ou 355 x 100 mm"
+                  ],
+                  pros: [
+                    "Charge de 180 kg avec une base à roues centrales",
+                    "Assise jusqu'à 660 mm de large"
+                  ],
+                  cons: [
+                    "Charge maximale : 180 kg au CERAHTEC, jusqu'à 205 kg pour la base dans la notice du fabricant selon les options",
+                    "Largeur hors tout non indiquée par le fabricant : à mesurer pour les portes et le véhicule",
+                    "Fauteuil très lourd : transport spécifique nécessaire"
+                  ],
+                  colors: []
+                }
+              },
               {
                 id: "logo-silver-topchair",
                 name: "Logo Silver Europe TopChair",
@@ -20155,6 +20703,60 @@ export const CATEGORIES: Category[] = [
             id: "pride_mobility",
             name: "Pride Mobility",
             models: [
+              {
+                id: "pride-mobility-outback-frep-b",
+                name: "Pride Mobility Outback",
+                description: "Fauteuil électrique tout-terrain à quatre roues motrices, pour sentiers, sable, herbe et graviers. Suspension indépendante SRS, pneus 15″ pneumatiques, électronique Q-Logic 3 et assise Tru-Balance 3, avec élévation en option. Jusqu'à 35 km d'autonomie et 136 kg. Inscrit dans les trois classes FREP (A, B et C).",
+                imageUrl: "https://www.pridemobility.fr/wp-content/uploads/sites/16/2018/02/Outback_Cadet_Left-1024x1024.jpg",
+                manufacturerUrl: "https://www.pridemobility.fr/produits/outback/",
+                isPediatric: false,
+                isBariatric: false,
+                details: {
+                  presentation: [
+                    "Quatre roues motrices, quatre moteurs, transmission 4x4.",
+                    "Suspension indépendante SRS et pneus 15″ pneumatiques.",
+                    "Assise Tru-Balance 3, en version standard ou avec lift.",
+                    "Éclairage LED de série."
+                  ],
+                  specs: [
+                    { label: "Catégorie LPPR", value: "FREP classe B (aussi inscrit en classes A et C)" },
+                    { label: "Largeur d'assise", value: "40,6 à 55,8 cm" },
+                    { label: "Profondeur d'assise", value: "40,6 à 55,8 cm" },
+                    { label: "Hauteur d'assise", value: "48,2, 50,8 ou 53,3 cm" },
+                    { label: "Vitesse maximale", value: "9,66 km/h" },
+                    { label: "Autonomie", value: "jusqu'à 35 km" },
+                    { label: "Poids maximal utilisateur", value: "136 kg" },
+                    { label: "Garde au sol", value: "12,49 cm (moteur)" },
+                    { label: "Batteries", value: "2 x 95 Ah" },
+                    { label: "Largeur hors-tout", value: "73,15 cm" },
+                    { label: "Longueur hors-tout", value: "106,68 cm" },
+                    { label: "Roues", value: "15\" pneumatiques" },
+                    { label: "Poids du fauteuil", value: "à partir de 225 kg" }
+                  ],
+                  options: [
+                    "Assise Tru-Balance 3 avec lift",
+                    "Caméra de recul",
+                    "Commandes adaptées (menton, tête), Bluetooth et infrarouge"
+                  ],
+                  pros: [
+                    "Stabilité et adhérence en terrain accidenté",
+                    "Assise très personnalisable",
+                    "Autonomie jusqu'à 35 km"
+                  ],
+                  cons: [
+                    "Poids de 225 kg et plus : véhicule de transport adapté nécessaire",
+                    "Largeur de 73 cm : passage difficile dans un intérieur étroit",
+                    "Classe B au CERAHTEC, mais bon de commande du fabricant en classe C : préciser la classe avec le revendeur avant la prescription"
+                  ],
+                  colors: [
+                    { name: "Camouflage blanc", hex: "#D9DAD3" },
+                    { name: "Tan", hex: "#C2A878" },
+                    { name: "Camouflage désert", hex: "#A89468" },
+                    { name: "Cadet", hex: "#5F7186" },
+                    { name: "Camouflage noir", hex: "#2B2C2B" }
+                  ]
+                }
+              },
               {
                 id: "pride-quantum-edge-3",
                 name: "Pride Mobility Quantum Edge 3",
@@ -22798,6 +23400,44 @@ export const CATEGORIES: Category[] = [
             ],
           },
           {
+            id: "roltec",
+            name: "Roltec",
+            models: [
+              {
+                id: "sks-roltec-sr-33rs-frev",
+                name: "SKS Roltec SR 33RS",
+                description: "Fauteuil roulant électrique verticalisateur de la gamme SKS Roltec, distribué en France par Osmoso Handicap. Il permet de passer de la position assise à la position debout. Largeur d'assise de 380 à 500 mm et charge maximale de 120 kg au CERAHTEC.",
+                imageUrl: "",
+                manufacturerUrl: "",
+                isPediatric: false,
+                isBariatric: false,
+                details: {
+                  presentation: [
+                    "Fauteuil électrique avec fonction de verticalisation.",
+                    "Assise élevable (lift)."
+                  ],
+                  specs: [
+                    { label: "Catégorie LPPR", value: "FREV" },
+                    { label: "Poids maximal utilisateur", value: "120 kg" },
+                    { label: "Largeur d'assise", value: "380 à 500 mm" },
+                    { label: "Batteries", value: "non indiqué" },
+                    { label: "Vitesse", value: "non indiqué" },
+                    { label: "Autonomie", value: "non indiqué" }
+                  ],
+                  options: [],
+                  pros: [
+                    "Verticalisation et élévation de l'assise"
+                  ],
+                  cons: [
+                    "Charge limitée à 120 kg",
+                    "Dimensions, vitesse et autonomie non indiquées : à demander au distributeur avant l'essai"
+                  ],
+                  colors: []
+                }
+              }
+            ],
+          },
+          {
             id: "sunrise_medical",
             name: "Sunrise Medical",
             models: [
@@ -24335,6 +24975,60 @@ export const CATEGORIES: Category[] = [
                 }
               },
             ]
+          },
+          {
+            id: "pride_mobility",
+            name: "Pride Mobility",
+            models: [
+              {
+                id: "pride-mobility-colt-plus-classe-b",
+                name: "Pride Mobility Colt Plus",
+                description: "Scooter à 4 roues démontable pour les trajets en extérieur, avec phares LED, panier avant et siège pivotant. Vitesse de 10 km/h, autonomie théorique de 26 km et charge jusqu'à 159 kg. Largeur hors tout de 56 cm.",
+                imageUrl: "https://www.pridemobility.fr/wp-content/uploads/sites/16/2025/09/Colt-Plus-NEW-2020-1024x860-1.jpg",
+                manufacturerUrl: "https://www.pridemobility.fr/produits/colt/",
+                isPediatric: false,
+                isBariatric: true,
+                details: {
+                  presentation: [
+                    "Scooter 4 roues de classe B, démontable pour le transport.",
+                    "Siège pivotant à demi-dossier.",
+                    "Phares LED et panier avant.",
+                    "Roues de 10\" à l'avant et à l'arrière."
+                  ],
+                  specs: [
+                    { label: "Catégorie LPPR", value: "Scooter classe B" },
+                    { label: "Poids maximal utilisateur", value: "159 kg" },
+                    { label: "Vitesse maximale", value: "10 km/h" },
+                    { label: "Autonomie", value: "26 km (théorique)" },
+                    { label: "Assise", value: "457 x 483 mm" },
+                    { label: "Largeur hors-tout", value: "560 mm" },
+                    { label: "Longueur hors-tout", value: "1194 mm" },
+                    { label: "Rayon de braquage", value: "1370 mm" },
+                    { label: "Garde au sol", value: "57 mm" },
+                    { label: "Poids sans batteries", value: "65 kg" },
+                    { label: "Batteries", value: "2 x 30 Ah" },
+                    { label: "Chargeur", value: "5 A, externe" },
+                    { label: "Diamètre des roues", value: "10\"" }
+                  ],
+                  options: [
+                    "Dispositif d'éclairage"
+                  ],
+                  pros: [
+                    "Charge utilisateur élevée (159 kg)",
+                    "Étroit pour un scooter 4 roues (56 cm)",
+                    "Démontable pour le coffre"
+                  ],
+                  cons: [
+                    "Rayon de braquage de 1,37 m : peu adapté à un intérieur étroit",
+                    "65 kg sans batteries : démontage nécessaire pour le transport",
+                    "Capacité des batteries : 30 Ah sur la page du fabricant et au CERAHTEC, 42 Ah sur le bon de commande"
+                  ],
+                  colors: [
+                    { name: "Rouge", hex: "#C8102E" }
+                  ]
+                }
+              }
+            ],
           },
           {
             id: "vermerein",
