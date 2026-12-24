@@ -14892,66 +14892,6 @@ export const CATEGORIES: Category[] = [
                 }
               },
               {
-                id: 'pride-sixi-hybrid',
-                name: 'Pride Sixi Hybrid',
-                description: "Fauteuil roulant hybride : la liberté d'un manuel, la puissance d'un électrique. Châssis manuel pliant équipé de roues motorisées amovibles et d'un joystick détachable, entièrement démontable : la pièce la plus lourde ne pèse que 11 kg. Architecture à 6 roues, suspensions brevetées (trottoirs jusqu'à 13 cm), électronique VR2 programmable, deux moteurs brushless 24 V, 8 km/h, jusqu'à 17 km d'autonomie, jusqu'à 125 kg.",
-                imageUrl: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJo4QstfZtZYrRdqCQ7wcoO5MxV4I4vvsPVw_W8SzjJQ&s=10',
-                manufacturerUrl: 'https://www.pridemobility.fr/produits/sixi-hybrid/',
-                isPediatric: false,
-                isBariatric: false,
-                details: {
-                  presentation: [
-                    "Modulable, démontable, transportable : châssis pliant, roues motorisées amovibles, joystick détachable.",
-                    "Compact et léger : la pièce la plus lourde ne pèse que 11 kg une fois démontée.",
-                    "Motorisation performante : deux moteurs brushless 24 V, 8 km/h, jusqu'à 17 km d'autonomie.",
-                    "Joystick VR2 entièrement personnalisable pour une conduite adaptée à chaque utilisateur.",
-                    "Six roues en contact permanent avec le sol : sécurité en pente, stabilité permanente.",
-                    "Système breveté de suspensions : trottoirs jusqu'à 13 cm ; système breveté de réglage de l'inclinaison de l'assise sur 15° (de -5° à +10°).",
-                    "Rayon de giration de 90 cm ; roues arrière motrices de 22'' pneumatiques, roues avant de 6''."
-                  ],
-                  specs: [
-                    { label: "Largeur d'assise", value: "40, 45 ou 50 cm" },
-                    { label: "Profondeur d'assise", value: "40 à 50 cm" },
-                    { label: "Hauteur d'assise", value: "45 ou 48 cm" },
-                    { label: "Hauteur du dossier", value: "45 à 51 cm (5 positions)" },
-                    { label: "Inclinaison du dossier", value: "80° à 110°" },
-                    { label: "Inclinaison de l'assise", value: "-5° à +10°" },
-                    { label: "Dimensions hors tout (assise 45 cm)", value: "Longueur 77 cm ; largeur 71 cm" },
-                    { label: "Rayon de giration", value: "90 cm" },
-                    { label: "Vitesse maximale", value: "8 km/h" },
-                    { label: "Autonomie", value: "Jusqu'à 17 km" },
-                    { label: "Batterie", value: "Lithium 12 Ah, chargeur 2 A" },
-                    { label: "Roues", value: "Arrière 22'' pneumatiques motorisées ; avant 6'' à bandage" },
-                    { label: "Poids de la pièce la plus lourde", value: "11 kg" },
-                    { label: "Poids max. utilisateur", value: "125 kg" }
-                  ],
-                  options: [
-                    "Accoudoirs réglables ou gouttières de positionnement",
-                    "Repose-pieds ou repose-jambes articulés",
-                    "Dossiers posturaux (ADI Contour, Deep, Extra Deep)",
-                    "Coussins d'assise techniques (Stealth, TruComfort, Coolcore)",
-                    "Appuis-tête (Essentiel, Contour, Original)"
-                  ],
-                  pros: [
-                    "Extrêmement facile à transporter : entièrement démontable et pliant.",
-                    "Excellente motricité grâce aux roues arrière de 22'' pneumatiques.",
-                    "Sécurité renforcée par le contact permanent des 6 roues.",
-                    "Vitesse de 8 km/h ; électronique VR2 programmable."
-                  ],
-                  cons: [
-                    "Autonomie de 17 km, pouvant être juste pour de très longues sorties quotidiennes.",
-                    "Largeur hors tout (71 cm pour une assise de 45 cm) importante pour certains passages étroits.",
-                    "Largeur d'assise minimale de 40 cm.",
-                    "Coloris repris de ta fiche assistant-ergo.fr (non détaillés sur la page)."
-                  ],
-                  colors: [
-                    { name: "Gris anthracite", hex: "#293133" },
-                    { name: "Noir", hex: "#1A1A1A" },
-                    { name: "Rouge", hex: "#C1121F" }
-                  ]
-                }
-              },
-              {
                 id: 'pride-jazzy-carbon',
                 name: 'Pride Jazzy Carbon',
                 description: "Fauteuil roulant électrique ultra-léger pour voyager facilement, en fibre de carbone, au design raffiné et à la finition haut de gamme : pliage en un seul geste et poids plume de 14,5 kg (sans batterie), le modèle le plus léger de la marque. Batterie lithium amovible approuvée pour le transport aérien, suspensions avant, joystick ergonomique avec port de charge USB. Jusqu'à 125 kg, 6 km/h, jusqu'à 20 km d'autonomie avec la batterie de 20 Ah.",
@@ -21116,7 +21056,6 @@ export const CATEGORIES: Category[] = [
             models: [
             { id: "sks-roltec-sr-31r-compact", name: "SKS Roltec SR 31R Compact", description: "Fauteuil roulant électrique SR 31R Compact de la gamme SKS Roltec (fabricants SKS REHAB AG / ROLTEC EL-KORESTOLE), listé au CERAHTEC. Batteries de 48 Ah selon le CERAHTEC. Les autres caractéristiques (poids max, largeurs d'assise, dimensions, autonomie) n'ont pas pu être vérifiées sur une page fabricant.", imageUrl: "", manufacturerUrl: "", isPediatric: false, isBariatric: false, details: { presentation: ["Fiche partielle : page produit fabricant introuvable"], specs: [{label: "Batteries", value: "48 Ah (CERAHTEC)"}, {label: "Poids maximal utilisateur", value: "non indiqué"}, {label: "Largeur d'assise", value: "non indiqué"}, {label: "Vitesse", value: "non indiqué"}, {label: "Autonomie", value: "non indiqué"}], options: [], pros: [], cons: ["Caractéristiques non vérifiées sur le site fabricant"], colors: [] } },
             { id: "sks-roltec-sr-33r", name: "SKS Roltec SR 33R", description: "Fauteuil roulant électrique SR 33R de la gamme SKS Roltec (SKS REHAB AG / ROLTEC EL-KORESTOLE), listé au CERAHTEC. Batteries de 63 Ah selon le CERAHTEC. Les autres caractéristiques n'ont pas pu être vérifiées sur une page fabricant.", imageUrl: "", manufacturerUrl: "", isPediatric: false, isBariatric: false, details: { presentation: ["Fiche partielle : page produit fabricant introuvable"], specs: [{label: "Batteries", value: "63 Ah (CERAHTEC)"}, {label: "Poids maximal utilisateur", value: "non indiqué"}, {label: "Largeur d'assise", value: "non indiqué"}, {label: "Vitesse", value: "non indiqué"}, {label: "Autonomie", value: "non indiqué"}], options: [], pros: [], cons: ["Caractéristiques non vérifiées sur le site fabricant"], colors: [] } },
-            { id: "sks-roltec-sr-33rs", name: "SKS Roltec SR 33RS", description: "Fauteuil roulant électrique verticalisateur SR 33RS de la gamme SKS Roltec (SKS REHAB AG / ROLTEC EL-KORESTOLE), listé au CERAHTEC. La largeur d'assise va de 380 à 500 mm selon le CERAHTEC. Les autres caractéristiques n'ont pas pu être vérifiées sur une page fabricant.", imageUrl: "", manufacturerUrl: "", isPediatric: false, isBariatric: false, details: { presentation: ["Fiche partielle : page produit fabricant introuvable", "Fonction verticalisation (CERAHTEC)"], specs: [{label: "Largeur d'assise", value: "380 à 500 mm (CERAHTEC)"}, {label: "Poids maximal utilisateur", value: "non indiqué"}, {label: "Batteries", value: "non indiqué"}, {label: "Vitesse", value: "non indiqué"}, {label: "Autonomie", value: "non indiqué"}], options: [], pros: ["Verticalisation"], cons: ["Caractéristiques non vérifiées sur le site fabricant"], colors: [] } },
             { id: "sks-roltec-sr-50m", name: "SKS Roltec SR 50M", description: "Fauteuil roulant électrique SR 50M de la gamme SKS Roltec (SKS REHAB AG / ROLTEC EL-KORESTOLE), distribué en France par A.C.A. et listé au CERAHTEC. Poids maximal utilisateur de 140 kg selon le CERAHTEC. Batteries et autres caractéristiques non indiquées.", imageUrl: "", manufacturerUrl: "", isPediatric: false, isBariatric: true, details: { presentation: ["Fiche partielle : page produit fabricant introuvable"], specs: [{label: "Poids maximal utilisateur", value: "140 kg (CERAHTEC)"}, {label: "Batteries", value: "non indiqué"}, {label: "Largeur d'assise", value: "non indiqué"}, {label: "Vitesse", value: "non indiqué"}, {label: "Autonomie", value: "non indiqué"}], options: [], pros: [], cons: ["Poids max à confirmer sur la page fabricant (non trouvée)"], colors: [] } },
             {
               id: "sks-roltec-sr-70f",
@@ -25374,38 +25313,6 @@ export const CATEGORIES: Category[] = [
             id: "pride_mobility",
             name: "Pride Mobility",
             models: [
-              {
-                id: "pride-mobility-colt-plus",
-                name: "Pride Mobility Colt Plus",
-                description: "Scooter à 4 roues pour l'autonomie en extérieur : suspensions avant et arrière, éclairage LED complet avec feux de signalisation, siège pivotant réglable en profondeur avec accoudoirs relevables, démontage Feather-Touch.",
-                imageUrl: "https://i.ibb.co/gLpSdHxG/Capture-d-cran-2026-09-08-114223.png",
-                manufacturerUrl: "https://www.pridemobility.fr/wp-content/uploads/sites/16/2026/06/SCO-B-COLT-PLUS-2026.pdf",
-                isPediatric: false,
-                isBariatric: true,
-                details: {
-                  presentation: [
-                    "Guidon ergonomique enveloppant.",
-                    "Port de charge USB sur le guidon.",
-                    "Pneus pleins increvables de 10\"."
-                  ],
-                  specs: [
-                    { label: "Poids maximal utilisateur", value: "159 kg" },
-                    { label: "Vitesse maximale", value: "10 km/h" },
-                    { label: "Autonomie maximale", value: "30 km" },
-                    { label: "Largeur d'assise", value: "450 mm" },
-                    { label: "Diamètre des roues", value: "10\" (pneus pleins)" },
-                    { label: "Batteries", value: "2 x 12 V / 40 Ah" }
-                  ],
-                  options: ["Porte-canne / porte-béquille", "Rétroviseurs latéraux", "Panier avant renforcé", "Housse imperméable", "Support pour déambulateur"],
-                  pros: ["Suspensions avant et arrière", "Démontage sans outils", "Éclairage LED performant"],
-                  cons: ["Rayon de braquage et encombrement : de l'espace nécessaire en intérieur", "Section la plus lourde conséquente à soulever", "Moins performant en pente à pleine charge", "Lien du site vers une plaquette PDF, image issue d'une capture d'écran"],
-                  colors: [
-                    { name: "Rouge", hex: "#C8102E" },
-                    { name: "Bleu", hex: "#1F5FA8" },
-                    { name: "Gris Silver", hex: "#B5B8BC" }
-                  ]
-                }
-              },
               {
                   id: "pride-victory-xl-140",
                   name: "Pride Victory XL 140",
