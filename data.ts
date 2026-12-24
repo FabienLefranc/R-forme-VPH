@@ -16409,123 +16409,6 @@ export const CATEGORIES: Category[] = [
                   ]
                 }
               },
-              {
-                id: "logo-silver-alltrack-m",
-                name: "Logo Silver Alltrack M",
-                description: "Fauteuil roulant électrique haut de gamme à traction médiane (6 roues), dédié aux personnes actives. Il pivote sur son axe (rayon de braquage 60 cm) pour manœuvrer en intérieur et reste stable en extérieur grâce à sa suspension interactive. Électronique R-Net, aide à la conduite Smart-Track et ajustements posturaux électriques.",
-                imageUrl: "https://www.logo-silver.fr/wp-content/uploads/2021/03/Alltrack-M3_front-view_Cobalt-Blue-800x942.jpg",
-                manufacturerUrl: "https://www.logo-silver.fr/produits/alltrack-m/",
-                isPediatric: false,
-                isBariatric: false,
-                details: {
-                  presentation: [
-                    "Traction médiane : le fauteuil pivote sur son propre axe.",
-                    "Suspension interactive sur les 6 roues (CG3 avec double roues avant).",
-                    "Électronique R-Net pour une conduite précise et personnalisable.",
-                    "Smart-Track : aide au maintien d'une trajectoire rectiligne.",
-                    "Conception modulaire avec ajustements posturaux électriques."
-                  ],
-                  specs: [
-                    { label: "Poids total (avec batteries)", value: "180 kg" },
-                    { label: "Poids des batteries", value: "34 kg (50 Ah) ou 46 kg (70 Ah)" },
-                    { label: "Poids maximal utilisateur", value: "136 kg" },
-                    { label: "Autonomie", value: "20 à 25 km" },
-                    { label: "Vitesse maximale", value: "10 km/h" },
-                    { label: "Largeurs d'assise", value: "380 à 610 mm" },
-                    { label: "Profondeurs d'assise", value: "380 à 560 mm" },
-                    { label: "Longueur (sans repose-jambes)", value: "910 mm" },
-                    { label: "Largeur hors tout", value: "600 ou 640 mm" },
-                    { label: "Hauteur", value: "1140 mm" },
-                    { label: "Pente maximale", value: "6°" },
-                    { label: "Franchissement d'obstacle", value: "6 cm" },
-                    { label: "Rayon de braquage", value: "60 cm" },
-                    { label: "Motorisation", value: "2 x 350 W" },
-                    { label: "Batteries", value: "gel 12 V 50 Ah ou 70 Ah (x 2)" }
-                  ],
-                  options: [
-                    "Bascule d'assise électrique (0° à 50°)",
-                    "Inclinaison de dossier électrique (0° à 68°)",
-                    "Repose-jambes électriques articulés (91° à 165°)",
-                    "Commandes spéciales (Switch-it, Stealth, ASL, MO-VIS)",
-                    "Batteries gel 70 Ah"
-                  ],
-                  pros: [
-                    "Excellente manœuvrabilité en intérieur",
-                    "Confort de franchissement grâce à la suspension",
-                    "Grande modularité des dimensions d'assise"
-                  ],
-                  cons: [
-                    "Poids total de 180 kg avec batteries : transport adapté nécessaire",
-                    "Pente maximale de 6°",
-                    "Batteries 70 Ah recommandées pour une utilisation active en extérieur",
-                    "Coloris issus du site assistant-ergo.fr (non détaillés sur la page fabricant)"
-                  ],
-                  colors: [
-                    { name: "Noir mat onyx", hex: "#16181A" },
-                    { name: "Rouge bonbon", hex: "#D1122B" },
-                    { name: "Habanero", hex: "#E8590C" },
-                    { name: "Bleu cobalt", hex: "#0047AB" },
-                    { name: "Cabernet", hex: "#5A1A2B" },
-                    { name: "Sublime", hex: "#B5D334" },
-                    { name: "Bleu indigo", hex: "#2E3A87" },
-                    { name: "Bubble gum métallique", hex: "#F29CC0" }
-                  ]
-                }
-              },
-              {
-                id: "logo-silver-alltrack-m-hd",
-                name: "Logo Silver Alltrack M HD",
-                description: "Version Heavy Duty de l'Alltrack M à traction médiane, avec structure et motorisation renforcées pour les utilisateurs plus corpulents. Elle garde un rayon de braquage ultra-court (60 cm) et une suspension interactive haute performance. Assise modulaire extra-large jusqu'à 660 mm.",
-                imageUrl: "https://www.logo-silver.fr/wp-content/uploads/2019/02/ALLTRACKM.png",
-                manufacturerUrl: "https://www.logo-silver.fr/produits/alltrack-m/",
-                isPediatric: false,
-                isBariatric: true,
-                details: {
-                  presentation: [
-                    "Structure et motorisation renforcées (Heavy Duty).",
-                    "Traction médiane : pivote sur soi-même dans les espaces restreints.",
-                    "Suspension interactive qui garde les 6 roues au sol.",
-                    "Smart-Track disponible pour corriger les dérives de trajectoire.",
-                    "Assise modulaire extra-large pour un positionnement bariatrique précis."
-                  ],
-                  specs: [
-                    { label: "Poids maximal utilisateur", value: "181 ou 250 kg (selon configuration)" },
-                    { label: "Vitesse maximale", value: "10 km/h" },
-                    { label: "Largeur d'assise", value: "jusqu'à 660 mm (selon option HD)" },
-                    { label: "Profondeur d'assise", value: "jusqu'à 610 mm" },
-                    { label: "Rayon de braquage", value: "60 cm" },
-                    { label: "Batteries", value: "gel 12 V 70 Ah x 2" }
-                  ],
-                  options: [
-                    "Bascule d'assise électrique renforcée",
-                    "Inclinaison de dossier électrique haute capacité",
-                    "Repose-jambes électriques robustes",
-                    "Électronique R-Net avec écran couleur et Bluetooth",
-                    "Lift d'assise renforcé"
-                  ],
-                  pros: [
-                    "Charge exceptionnelle (181 à 250 kg) sans perdre en maniabilité intérieure",
-                    "Confort de roulement grâce à la suspension adaptée aux poids lourds",
-                    "Composants mécaniques et motorisation robustes"
-                  ],
-                  cons: [
-                    "Largeur totale plus importante dans certaines configurations HD",
-                    "Poids du fauteuil très élevé : équipement de transport spécifique",
-                    "Consommation de batterie plus rapide",
-                    "Données issues du site assistant-ergo.fr : la page fabricant ne détaille pas la version HD, à vérifier"
-                  ],
-                  colors: [
-                    { name: "Noir mat onyx", hex: "#16181A" },
-                    { name: "Rouge bonbon", hex: "#D1122B" },
-                    { name: "Habanero", hex: "#E8590C" },
-                    { name: "Bleu cobalt", hex: "#0047AB" },
-                    { name: "Cabernet", hex: "#5A1A2B" },
-                    { name: "Sublime", hex: "#B5D334" },
-                    { name: "Bleu indigo", hex: "#2E3A87" },
-                    { name: "Bubble gum métallique", hex: "#F29CC0" }
-                  ]
-                }
-              }
             ]
           },
           {
@@ -17752,76 +17635,6 @@ export const CATEGORIES: Category[] = [
               },
             ],            
           },
-          {
-            id: "logo silver europe",
-            name: "Logo Silver Europe",
-            models: [
-              {
-                id: "logo-silver-alltrack-r",
-                name: "Logo Silver Alltrack R",
-                description: "Fauteuil roulant électrique à propulsion hybride, qui combine les performances extérieures d'une propulsion arrière et la maniabilité intérieure d'une traction médiane (rayon de braquage 55 cm). Suspension interactive CG3 sur les six roues, électronique R-Net, aide à la conduite Smart-Track et fonctions motorisées programmables.",
-                imageUrl: "https://www.logo-silver.fr/wp-content/uploads/2021/03/Alltrack-R3-front-view-Candy-Red.jpg",
-                manufacturerUrl: "https://www.logo-silver.fr/produits/alltrack-r/",
-                isPediatric: false,
-                isBariatric: false,
-                details: {
-                  presentation: [
-                    "Configuration hybride entre traction médiane et propulsion arrière.",
-                    "Suspension interactive CG3 double action sur les six roues et le siège.",
-                    "Électronique R-Net : programmation précise des vérins et des positions.",
-                    "Smart-Track pour garder une trajectoire rectiligne.",
-                    "Conception compacte pour les passages de portes et les espaces restreints."
-                  ],
-                  specs: [
-                    { label: "Poids total", value: "environ 180 kg (selon options)" },
-                    { label: "Poids des batteries", value: "34 kg (50 Ah) ou 46 kg (70 Ah)" },
-                    { label: "Poids maximal utilisateur", value: "136 kg" },
-                    { label: "Autonomie", value: "20 à 25 km" },
-                    { label: "Vitesse maximale", value: "10 km/h" },
-                    { label: "Largeur d'assise", value: "380 à 610 mm" },
-                    { label: "Profondeur d'assise", value: "380 à 560 mm" },
-                    { label: "Longueur (sans repose-jambes)", value: "910 mm" },
-                    { label: "Largeur hors tout", value: "600 ou 640 mm" },
-                    { label: "Hauteur", value: "1100 mm" },
-                    { label: "Hauteur sol-siège (site assistant-ergo.fr)", value: "395 à 475 mm" },
-                    { label: "Pente maximale", value: "6° (stabilité statique 9°)" },
-                    { label: "Rayon de braquage", value: "55 cm" },
-                    { label: "Motorisation", value: "2 x 350 W" },
-                    { label: "Batteries", value: "gel 12 V 50 Ah ou 70 Ah (x 2)" }
-                  ],
-                  options: [
-                    "Bascule électrique d'assise (0° à 50°)",
-                    "Inclinaison électrique du dossier (90° à 160°)",
-                    "Repose-jambes électriques articulés",
-                    "Joystick CJSM2 et keypad",
-                    "Commandes spéciales (Switch-it, Stealth, ASL, MO-VIS)",
-                    "Batteries gel 70 Ah"
-                  ],
-                  pros: [
-                    "Rayon de braquage très court pour un fauteuil à propulsion",
-                    "Très bonne absorption des chocs (suspension sur 6 roues)",
-                    "Polyvalent entre ville, intérieur et sorties en extérieur"
-                  ],
-                  cons: [
-                    "Franchissement limité à 6 cm sans aide spécifique",
-                    "Poids d'environ 180 kg : rampes ou véhicule adapté",
-                    "Vitesse limitée à 10 km/h",
-                    "Coloris issus du site assistant-ergo.fr (non listés sur la page fabricant)"
-                  ],
-                  colors: [
-                    { name: "Noir mat onyx", hex: "#16181A" },
-                    { name: "Rouge bonbon", hex: "#D1122B" },
-                    { name: "Habanero", hex: "#E8590C" },
-                    { name: "Bleu cobalt", hex: "#0047AB" },
-                    { name: "Cabernet", hex: "#5A1A2B" },
-                    { name: "Sublime", hex: "#B5D334" },
-                    { name: "Bleu indigo", hex: "#2E3A87" },
-                    { name: "Bubble gum métallique", hex: "#F29CC0" }
-                  ]
-                }
-              }
-            ]
-            },
         ],
       },
       {
@@ -22157,7 +21970,14 @@ export const CATEGORIES: Category[] = [
                     { label: "Largeur de la base", value: "60 ou 64 cm" },
                     { label: "Garde au sol", value: "9 cm" },
                     { label: "Lift", value: "28 cm" },
-                    { label: "Poids total", value: "180 kg" }
+                    { label: "Poids total", value: "180 kg" },
+                    { label: "Largeur d'assise", value: "380 à 610 mm" },
+                    { label: "Profondeur d'assise", value: "380 à 560 mm" },
+                    { label: "Longueur (sans repose-jambes)", value: "910 mm" },
+                    { label: "Hauteur", value: "1100 mm" },
+                    { label: "Pente maximale", value: "6° (stabilité statique 9°)" },
+                    { label: "Motorisation", value: "2 x 350 W" },
+                    { label: "Batteries", value: "gel 12 V 50 Ah ou 70 Ah (x 2)" }
                   ],
                   options: [
                     "Dossier électrique avec réduction de cisaillement",

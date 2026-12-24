@@ -1909,18 +1909,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://assistant-ergo.fr/?cat=electrique&amp;sous=FRE_CLASSE_B&amp;marque=logo+silver+europe&amp;modele=logo-silver-alltrack-m</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://assistant-ergo.fr/?cat=electrique&amp;sous=FRE_CLASSE_B&amp;marque=logo+silver+europe&amp;modele=logo-silver-alltrack-m-hd</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://assistant-ergo.fr/?cat=electrique&amp;sous=FRE_CLASSE_B&amp;marque=meyra</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
@@ -2084,18 +2072,6 @@
   </url>
   <url>
     <loc>https://assistant-ergo.fr/?cat=electrique&amp;sous=FRE_CLASSE_C&amp;marque=ergo+concept&amp;modele=ergoconcept-br8l-explorer</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://assistant-ergo.fr/?cat=electrique&amp;sous=FRE_CLASSE_C&amp;marque=logo+silver+europe</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://assistant-ergo.fr/?cat=electrique&amp;sous=FRE_CLASSE_C&amp;marque=logo+silver+europe&amp;modele=logo-silver-alltrack-r</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
